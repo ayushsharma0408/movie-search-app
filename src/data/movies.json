@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1,
+    "title": "Deadpool and Wolverine",
+    "genre": "Sci-Fi",
+    "year": 2024,
+    "rating": 7.5,
+    "overview": "Deadpool's peaceful existence comes crashing down when the Time Variance Authority recruits him to help safeguard the multiverse. He soon unites with his would-be pal, Wolverine, to complete the mission and save his world from an existential threat.",
+    "runtime": 148
+  },
+  {
+    "id": 2,
+    "title": "Bhool Chuk Maaf",
+    "genre": "Comedy",
+    "year": 2025,
+    "rating": 5.8,
+    "overview": "Ranjan, a small-town romantic boy from Banaras, lands a government job to marry Titli but forgets his vow to Lord Shiva-only to be trapped until he fulfils his promise. A hilarious tale of love, fate, and redemption unfolds.",
+    "runtime": 152
+  },
+  {
+    "id": 3,
+    "title": "Dhurandhar (धुरंधर)",
+    "genre": "Action",
+    "year": 2026,
+    "rating": 8.6,
+    "overview": "An underworld saga following a network of criminals, informants and operatives whose lives intersect, navigating covert operations, espionage and betrayals.",
+    "runtime": 142
+  },
+  {
+    "id": 4,
+    "title": "One Two Cha Cha Chaa",
+    "genre": "Drama",
+    "year": 2025,
+    "rating": 5.6,
+    "overview": "One Two Cha Cha Chaa is a 2026 Indian Hindi-language action adventure comedy film directed by Abhishek Raj and Rajneesh Thakur. The film stars Nyra Banerjee, Ashutosh Rana, Lalit Prabhakar, Abhimanyu Singh, Mukesh Tiwari, Harsh Mayar, and Anant V. Joshi. It was theatrically released on 16 January 2026.",
+    "runtime": 220
+  },
+
+  {
+    "id": 5,
+    "title": "The Martian",
+    "genre": "Sci-Fi",
+    "year": 2015,
+    "rating": 8.0,
+    "overview": "Mark Watney, an astronaut, strives to survive in Mars when a space mission goes wrong. While he undergoes different challenges, his colleagues in NASA exhaust all options to bring him home.",
+    "runtime": 182
+  },
+
+  {
+    "id": 6,
+    "title": "Arrival",
+    "genre": "Sci-Fi",
+    "year": 2016,
+    "rating": 7.9,
+    "overview": "When mysterious spacecraft touch down across the globe, an elite team - led by expert linguist Louise Banks (Amy Adams) - are brought together to investigate.",
+    "runtime": 162
+  },
+
+  {
+    "id": 7,
+    "title": " Border 2",
+    "genre": "Action",
+    "year": 2026,
+    "rating": 6.2,
+    "overview": "Young Indian fighters prepared to protect their homeland from a greater threat during the 1971 Indo-Pak war.",
+    "runtime": 205
+  },
+
+  {
+    "id": 8,
+    "title": "De De Pyaar De 2",
+    "genre": "Drama",
+    "year": 2025,
+    "rating": 6.7,
+    "overview": "Love faces its toughest test yet as Ashish visits Ayesha's family home. Will the age-gap romance win hearts or stir things up? This Pyaar vs Parivaar clash promises a relatable, riotous ride for every kind of audience.",
+    "runtime": 173
+  }
+]
